@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library Management System",
+  "description": "Smart Library Management System powered by a manual FIFO Queue data structure for automated book reservations, auto-allocation on return, and interactive queue visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
